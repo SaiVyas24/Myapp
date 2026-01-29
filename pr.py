@@ -11,4 +11,3 @@ if name:
     st.success(f"Welcome, {name} 🎉")
 
 st.button("Click Me")
-
